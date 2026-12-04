@@ -21,7 +21,7 @@
 <h1 align="center">Hey there, I'm Sneha</h1>
 
 <a href="https://github.com/Sneha73685">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=6F4DAB&center=true&vCenter=true&width=800&lines=AI%2FML+Researcher;Data-Driven+Systems+Builder;Machine+Learning+Engineer;Researching+Intelligent+Systems;Exploring+Motorsport+Analytics" alt="Typing animation">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=6F4DAB&center=true&vCenter=true&width=800&lines=Computer+Science+and+Artificial+Intelligence+Engineer;Data-Driven+Systems+Builder;Machine+Learning+Engineer;Researching+Intelligent+Systems;Exploring+Motorsport+Analytics" alt="Typing animation">
 </a>
 
 <br><br>
@@ -68,7 +68,7 @@ I'm an engineering student working across **AI/ML, applied research, and data-dr
 
 Most of what I build sits at the intersection of research and engineering: designing models, building the pipelines that feed them, and shipping the interfaces that make the output usable. Recent work spans computer vision, NLP, and full-stack data platforms.
 
-I'm increasingly drawn to **motorsport as an application domain**. Race telemetry, tyre degradation modeling, and strategy simulation are, at their core, the same class of problem I already work on — extracting signal from high-frequency, high-stakes data. It's a direction I'm building toward, not a role I hold today.
+I'm increasingly drawn to **motorsport as an application domain**. Race telemetry is, at its core, the same class of problem I already work on — extracting signal from high-frequency, high-stakes data. It's a direction I'm building toward, not a role I hold today.
 
 <br>
 
@@ -145,13 +145,13 @@ Responsible mental-health NLP pipeline with sentiment analysis, depression-risk 
 <tr><td>
 
 **[PitWall](https://github.com/Sneha73685/pitwall)**
-Open-source F1 race engineering platform for telemetry analysis, lap comparison, session analytics, and tyre strategy insights.
+Open-source F1 race engineering platform for telemetry analysis, lap comparison, and session analytics.
 `Python`
 
 </td></tr>
 <tr><td>
 
-**[CaseSync](https://github.com/Sneha73685/casesync)**
+**CaseSync**
 AI-powered FIR documentation assistant for law enforcement, with speech-to-text transcription, multilingual (Bhashini) support, and entity extraction for structured case drafting.
 `Python` `FastAPI` `PostgreSQL`
 
@@ -165,14 +165,14 @@ AI-powered anti-drone security system that detects, classifies, and tracks unaut
 </td></tr>
 <tr><td>
 
-**[Aether](https://github.com/Sneha73685/aether)**
+**Aether**
 Browser-native, GPU-accelerated particle and simulation engine driven by real-time webcam hand tracking — no controllers, no markers.
 `TypeScript`
 
 </td></tr>
 <tr><td>
 
-**[Veyra](https://github.com/Sneha73685/veyra)**
+**Veyra**
 Evidence-grounded AI mock interview platform that tailors interviews to a candidate's resume and target job description, with structured, explainable feedback.
 `Python`
 
@@ -259,10 +259,10 @@ Full-stack second-hand book marketplace connecting buyers and sellers, with secu
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/sneha-b21374249/">
+<a href="https://www.linkedin.com/in/sneha73685/">
   <img src="https://img.shields.io/badge/LinkedIn-6F4DAB?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0F172A" alt="LinkedIn">
 </a>
-<a href="mailto:snehawork21@gmail.com">
+<a href="mailto:snehasneha73685@gmail.com">
   <img src="https://img.shields.io/badge/Email-4C6EF5?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0F172A" alt="Email">
 </a>
 
