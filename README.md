@@ -21,7 +21,7 @@
 <h1 align="center">Hey there, I'm Sneha</h1>
 
 <a href="https://github.com/Sneha73685">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=6F4DAB&center=true&vCenter=true&width=800&lines=Computer+Science+and+Artificial+Intelligence+Engineer;Data-Driven+Systems+Builder;Machine+Learning+Engineer;Researching+Intelligent+Systems;Exploring+Motorsport+Analytics" alt="Typing animation">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=6F4DAB&center=true&vCenter=true&width=800&lines=Computer+Science+and+Artificial+Intelligence+Engineer;AI%2FML+Research;Reliable+Intelligent+Systems;Data-Driven+Systems;Motorsport+Analytics" alt="Typing animation">
 </a>
 
 <br><br>
@@ -38,15 +38,7 @@
 
 <br><br>
 
-<a href="#about-me">About</a>
-&nbsp;&nbsp;•&nbsp;&nbsp;
-<a href="#tech-stack">Tech Stack</a>
-&nbsp;&nbsp;•&nbsp;&nbsp;
-<a href="#selected-work">Selected Work</a>
-&nbsp;&nbsp;•&nbsp;&nbsp;
-<a href="#github-analytics">GitHub Analytics</a>
-&nbsp;&nbsp;•&nbsp;&nbsp;
-<a href="#connect">Connect</a>
+<a href="#about-me">About</a>&nbsp;&nbsp;•&nbsp;&nbsp;<a href="#tech-stack">Tech Stack</a>&nbsp;&nbsp;•&nbsp;&nbsp;<a href="#selected-work">Selected Work</a>&nbsp;&nbsp;•&nbsp;&nbsp;<a href="#experience">Experience</a>&nbsp;&nbsp;•&nbsp;&nbsp;<a href="#github-analytics">GitHub Analytics</a>&nbsp;&nbsp;•&nbsp;&nbsp;<a href="#connect">Connect</a>
 
 </div>
 
@@ -64,17 +56,17 @@
 <tr>
 <td width="65%" valign="top">
 
-I'm an engineering student working across **AI/ML, applied research, and data-driven systems** — building software that turns raw, often messy data into something a system, or a person, can act on.
+I'm a **Computer Science and Artificial Intelligence** engineer working across applied ML research and software engineering.
 
-Most of what I build sits at the intersection of research and engineering: designing models, building the pipelines that feed them, and shipping the interfaces that make the output usable. Recent work spans computer vision, NLP, and full-stack data platforms.
+The question that connects most of my work: **how do intelligent systems behave when their data is incomplete, noisy, biased, or only partially observed — and when can we actually trust what they report?** That shows up as an interest in probabilistic modelling, uncertainty quantification, counterfactual evaluation, and evaluation protocols that hold up under scrutiny, not just headline metrics.
 
-I'm increasingly drawn to **motorsport as an application domain**. Race telemetry is, at its core, the same class of problem I already work on — extracting signal from high-frequency, high-stakes data. It's a direction I'm building toward, not a role I hold today.
+I like building systems end to end: data pipelines, modelling, backend services, and the interfaces people use to read the output. Doing the whole thing keeps me honest about where errors come from.
+
+**Motorsport** is the domain I keep coming back to. Race telemetry is a noisy, partially observed view of a physical system, which makes it a natural testbed for the questions above. It's a research and career direction, not a role I hold today.
 
 <br>
 
-**Currently focused on →** applied ML research · data pipelines · systems engineering
-
-**Building toward →** applying AI and data systems to motorsport analytics
+**Research interests →** probabilistic modelling · uncertainty quantification · reliable ML & evaluation · decision-making under partial observability · counterfactual evaluation · simulation · ML for physical systems and motorsport
 
 </td>
 
@@ -104,23 +96,22 @@ I'm increasingly drawn to **motorsport as an application domain**. Race telemetr
 
 ### Languages
 
-<img src="https://skillicons.dev/icons?i=python,cpp,js,ts,r" height="52" alt="Python, C++, JavaScript, TypeScript, R">
+<img src="https://skillicons.dev/icons?i=python,cpp,js,ts" height="52" alt="Python, C++, JavaScript, TypeScript"><br>
+`SQL`
 
-<br><br>
+### Machine Learning & Data
 
-### AI / ML & Data
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" height="52" alt="PyTorch, TensorFlow, scikit-learn"><br>
+`LightGBM` &nbsp; `Hugging Face Transformers` &nbsp; `NumPy` &nbsp; `pandas` &nbsp; `SciPy`
 
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,pandas,numpy,opencv" height="52" alt="TensorFlow, PyTorch, Scikit-learn, Pandas, NumPy, OpenCV">
+### Backend & Infrastructure
 
-<br><br>
+<img src="https://skillicons.dev/icons?i=fastapi,flask,postgres,mysql,mongodb,docker,git" height="52" alt="FastAPI, Flask, PostgreSQL, MySQL, MongoDB, Docker, Git">
 
-### Web & Infrastructure
+### Frontend & Visualisation
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,fastapi,flask,postgres,mysql,mongodb,docker,git,github" height="52" alt="React, Next.js, FastAPI, Flask, PostgreSQL, MySQL, MongoDB, Docker, Git, GitHub">
-
-<br><br>
-
-`FastF1` &nbsp; `YOLOv8` &nbsp; `Bhashini` &nbsp; `SDR`
+<img src="https://skillicons.dev/icons?i=react,nextjs,threejs" height="52" alt="React, Next.js, Three.js"><br>
+`WebGL`
 
 </div>
 
@@ -137,51 +128,112 @@ I'm increasingly drawn to **motorsport as an application domain**. Race telemetr
 <table align="center" width="100%">
 <tr><td>
 
-**[Sentiment Analysis](https://github.com/Sneha73685/sentiment-analysis)**
-Responsible mental-health NLP pipeline with sentiment analysis, depression-risk inference, trajectory analysis, and uncertainty-aware simulation.
-`Python`
+**[Worker Marketplace](https://github.com/Sneha73685/worker-marketplace)** · <sub>research simulator</sub>
+A recommender-system simulator for studying ranking under partial observability and exposure bias. Hidden ground truth is modelled separately from what the platform can observe, so ranking policies and counterfactual estimators can be compared against a known truth: LightGBM ranking baselines, IPS, SNIPS, and doubly robust estimation, with paired bootstrap significance testing.
+`Python` `LightGBM` `Counterfactual Evaluation`
 
 </td></tr>
 <tr><td>
 
 **[PitWall](https://github.com/Sneha73685/pitwall)**
-Open-source F1 race engineering platform for telemetry analysis, lap comparison, and session analytics.
-`Python`
+F1 telemetry analysis and race-engineering platform built on FastF1 data: telemetry processing, lap comparison and delta analysis, lap-validity classification, pit-stop and stint analysis, and cross-season pace trends, backed by Parquet-based caching.
+`Python` `FastF1` `FastAPI` `PostgreSQL` `Parquet` `React`
 
 </td></tr>
 <tr><td>
 
-**CaseSync**
-AI-powered FIR documentation assistant for law enforcement, with speech-to-text transcription, multilingual (Bhashini) support, and entity extraction for structured case drafting.
-`Python` `FastAPI` `PostgreSQL`
+**TeestaGuard** · <sub>private repository</sub>
+AI-assisted geospatial flood-intelligence platform focused on the October 2023 South Lhonak Lake GLOF and its downstream impact on the Teesta River. Works with terrain-derived information (Copernicus GLO-30 DEM, HAND-based terrain zones), settlement exposure, typed query tools with provenance, and GIS map-layer specifications. Flood-prone zones are derived from terrain, not observed inundation.
+`Python` `rasterio` `Copernicus GLO-30 DEM`
 
 </td></tr>
 <tr><td>
 
-**[DomeWatch](https://github.com/Sneha73685/Domewatch)**
-AI-powered anti-drone security system that detects, classifies, and tracks unauthorized drones using computer vision for real-time airspace protection.
-`TypeScript` `Computer Vision`
+**[CaseSync](https://github.com/Sneha73685/case_sync)**
+AI-assisted FIR documentation. The original **team prototype** combined speech-to-text, Bhashini language support, entity extraction, and FIR drafting. **My later rebuild** adds an opt-in speech-recognition adapter, a pinned BERT NER model with rule-based extraction, field-by-field evidence verification, append-only officer review, and English/Hindi PDF generation from an immutable, SHA-256-hashed approved snapshot. The system drafts; an officer reviews and approves the final document.
+`Python` `FastAPI` `BERT` `Bhashini`
 
 </td></tr>
 <tr><td>
 
-**Aether**
-Browser-native, GPU-accelerated particle and simulation engine driven by real-time webcam hand tracking — no controllers, no markers.
-`TypeScript`
+**[DomeWatch](https://github.com/Sneha73685/domewatch)** · <sub>Runner-up, Maha Hackathon 1.0</sub>
+AI-assisted anti-drone detection using YOLOv8 and computer vision. I led the four-person team behind the original hackathon submission. After the competition, I separately restored the YOLOv8 and FastAPI detection pipeline.
+`YOLOv8` `OpenCV` `FastAPI`
 
 </td></tr>
 <tr><td>
 
-**Veyra**
-Evidence-grounded AI mock interview platform that tailors interviews to a candidate's resume and target job description, with structured, explainable feedback.
-`Python`
+**[Sentiment Analysis](https://github.com/Sneha73685/sentiment-analysis)**
+An NLP classification experiment comparing TF-IDF with logistic regression against fine-tuned DistilBERT, with the emphasis on evaluation: data deduplication, stratified seeded splits, a frozen test set, calibration via ECE, error analysis, and five-seed stability.
+`Python` `scikit-learn` `DistilBERT`
+
+</td></tr>
+</table>
+
+<br>
+
+<h3 align="center">Additional Projects</h3>
+
+<table align="center" width="100%">
+<tr>
+<td width="50%" valign="top">
+
+**[Aether](https://github.com/Sneha73685/aether)**
+Browser-based GPU particle simulation driven by webcam hand tracking.
+`Three.js` `WebGL` `GLSL`
+
+</td>
+<td width="50%" valign="top">
+
+**Veyra** · <sub>private</sub>
+Personalised mock-interview platform with evidence-traced feedback.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[Punah-Pustak v2](https://github.com/Sneha73685/Punah-Pustak)**
+Used-book marketplace redevelopment as a typed and tested application.
+`FastAPI` `React`
+
+</td>
+<td width="50%" valign="top">
+
+**Mansi v2** · <sub>private</sub>
+Privacy-conscious, non-diagnostic mental-wellbeing app with safety-first design and encrypted journaling.
+
+</td>
+</tr>
+</table>
+
+<br>
+
+---
+
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!-- EXPERIENCE & RECOGNITION -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+
+<h2 id="experience" align="center">Experience & Recognition</h2>
+
+<table align="center" width="100%">
+<tr><td>
+
+**Eviden (Atos)** · Project Trainee · <sub>Sep 2025 – Oct 2025</sub>
+Worked on TeestaGuard, an AI-assisted geospatial flood-intelligence project for the Teesta River basin.
 
 </td></tr>
 <tr><td>
 
-**[Punah-Pustak](https://github.com/Sneha73685/Punah-Pustak)**
-Full-stack second-hand book marketplace connecting buyers and sellers, with secure authentication, listings, search, and user profiles.
-`React` `FastAPI` `PostgreSQL`
+**Simplify Money** · Software Engineering Intern · <sub>Mar 2025 – Apr 2025</sub>
+Python backend development for Kuber.ai, a RAG chatbot. Optimised tokenisation to cut API token usage by ~20%, and refactored backend scripts to improve latency by ~30%.
+
+</td></tr>
+<tr><td>
+
+**Maha Hackathon 1.0** · Runner-up
+Led a four-person team building DomeWatch. Team prize: ₹1 lakh.
 
 </td></tr>
 </table>
@@ -259,10 +311,10 @@ Full-stack second-hand book marketplace connecting buyers and sellers, with secu
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/sneha73685/">
+<a href="https://www.linkedin.com/in/sneha-b21374249/">
   <img src="https://img.shields.io/badge/LinkedIn-6F4DAB?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0F172A" alt="LinkedIn">
 </a>
-<a href="mailto:snehasneha73685@gmail.com">
+<a href="mailto:snehawork21@gmail.com">
   <img src="https://img.shields.io/badge/Email-4C6EF5?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0F172A" alt="Email">
 </a>
 
@@ -284,7 +336,7 @@ Full-stack second-hand book marketplace connecting buyers and sellers, with secu
 
 <div align="center">
 
-<sub>Researching · building · iterating — toward AI-driven systems for motorsport.</sub>
+<sub>Researching · building · asking when intelligent systems can be trusted.</sub>
 
 <br><br>
 
